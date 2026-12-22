@@ -1,0 +1,1 @@
+trial,repeat,case,clock_mhz,power_limit_w,calls,elapsed_s,cuda_ms,energy_j,avg_power_w,j_per_call,throughput,efficiency,mean_sm_mhz,min_sm_mhz,max_sm_mhz,mean_mem_mhz,max_temp_c,cap_fraction,mean_util_pct,attempt,utc_start,energy_start_mj,energy_end_mj,warmup_s,samples,mean_sample_w,mean_mem_util_pct,clock_miss_fraction,flags

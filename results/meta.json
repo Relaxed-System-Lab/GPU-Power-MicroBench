@@ -1,0 +1,51 @@
+{
+  "config": {
+    "cases": [
+      "G1",
+      "G2",
+      "G3",
+      "G4",
+      "G5",
+      "G6",
+      "H1",
+      "H2",
+      "H3",
+      "H4"
+    ],
+    "clocks": [
+      "auto",
+      345,
+      600,
+      900,
+      1200,
+      1500,
+      1755
+    ],
+    "limits_w": [
+      200,
+      250,
+      310,
+      350
+    ],
+    "passes": 3,
+    "warmup_s": 2.0,
+    "duration_s": 5.0,
+    "seed": 20261222
+  },
+  "start": "2026-12-22T03:43:33.831+00:00",
+  "before": {
+    "uuid": "GPU-835ba0d7-7218-84be-af2e-2beba13420e8",
+    "name": "NVIDIA H100 PCIe",
+    "driver_version": "570.195.03",
+    "clocks.sm": "1605",
+    "clocks.mem": "1593",
+    "utilization.gpu": "0",
+    "power.limit": "350.00",
+    "enforced.power.limit": "350.00",
+    "power.min_limit": "200.00",
+    "power.max_limit": "350.00",
+    "memory.used": "0"
+  },
+  "restore_clock": "1600",
+  "executable_sha256": "62a03d6edd053b93500f969c4bc5356e6975926aa44265bdbfe8e87980f33435"
+}

@@ -1,0 +1,11 @@
+OK G1 calls_per_graph=62 bf16_f32_TN algo=66 tile=196 stages=35 splitk=1 reduction=0 swizzle=0 custom=0 inner=0 cluster=4 workspace_bytes=0 valid=8/8 tune_ms=0.065258 samples=256 max_abs_error=0.229575
+OK G2 calls_per_graph=59 bf16_f32_TN algo=66 tile=196 stages=35 splitk=1 reduction=0 swizzle=0 custom=0 inner=0 cluster=4 workspace_bytes=0 valid=8/8 tune_ms=0.067281 samples=256 max_abs_error=0.180808
+OK G3 calls_per_graph=52 bf16_f32_TN algo=66 tile=20 stages=35 splitk=1 reduction=0 swizzle=0 custom=3 inner=0 cluster=5 workspace_bytes=0 valid=8/8 tune_ms=0.07726 samples=256 max_abs_error=0.123618
+OK G4 calls_per_graph=8 bf16_f32_TN algo=66 tile=23 stages=35 splitk=1 reduction=0 swizzle=0 custom=4 inner=0 cluster=3 workspace_bytes=4 valid=8/8 tune_ms=0.444576 samples=256 max_abs_error=0.124738
+OK G5 calls_per_graph=15 bf16_f32_TN algo=66 tile=20 stages=35 splitk=1 reduction=0 swizzle=0 custom=3 inner=0 cluster=5 workspace_bytes=4 valid=8/8 tune_ms=0.26264 samples=256 max_abs_error=0.199354
+OK G6 calls_per_graph=2 bf16_f32_TN algo=66 tile=24 stages=35 splitk=1 reduction=0 swizzle=0 custom=7 inner=0 cluster=5 workspace_bytes=4 valid=8/8 tune_ms=1.97699 samples=256 max_abs_error=0.23365
+OK H1 calls_per_graph=4 copy_kernel fp32 n=268435456 threads=256 blocks=262144 lanes=4 seed_x=1729
+OK H2 calls_per_graph=4 scale_kernel fp32 n=268435456 threads=256 blocks=262144 lanes=4 seed_x=1729 alpha=1.25
+OK H3 calls_per_graph=3 triad_kernel fp32 n=268435456 threads=256 blocks=262144 lanes=4 seed_x=1729 seed_y=314159 alpha=1.25
+OK H4 calls_per_graph=4 relu_kernel fp32 n=268435456 threads=256 blocks=262144 lanes=4 seed_x=1729
+READY

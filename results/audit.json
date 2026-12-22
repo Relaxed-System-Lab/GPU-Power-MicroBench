@@ -1,0 +1,105 @@
+{
+  "complete": true,
+  "valid_trials": 840,
+  "planned_trials": 840,
+  "discarded_trials": 0,
+  "samples": 42840,
+  "sampling_gap_max_s": 0.1129607319999999,
+  "peak_temp_c": 70,
+  "median_abs_difference_power_vs_counter_pct": 0.2656264957335508,
+  "max_abs_difference_power_vs_counter_pct": 1.8762595015438865,
+  "max_board_power_minus_limit_w": 21.700148615850907,
+  "total_energy_j": 1030641.329,
+  "measured_s": 4209.324468549,
+  "min_window_s": 5.003073576,
+  "min_warmup_s": 2.000133788,
+  "max_cuda_wall_gap_pct": 0.3404104191400026,
+  "timed_calls": 17578992,
+  "seeded_order_verified": true,
+  "config_compared": true,
+  "exit_and_log_checked": true,
+  "per_case": {
+    "G1": {
+      "setup_validation": "OK",
+      "trials": 84,
+      "calls_per_graph": 62,
+      "settings": 28,
+      "timed_calls": 5968120,
+      "samples": 4284
+    },
+    "G2": {
+      "setup_validation": "OK",
+      "trials": 84,
+      "calls_per_graph": 59,
+      "settings": 28,
+      "timed_calls": 5746954,
+      "samples": 4284
+    },
+    "G3": {
+      "setup_validation": "OK",
+      "trials": 84,
+      "calls_per_graph": 52,
+      "settings": 28,
+      "timed_calls": 3138928,
+      "samples": 4284
+    },
+    "G4": {
+      "setup_validation": "OK",
+      "trials": 84,
+      "calls_per_graph": 8,
+      "settings": 28,
+      "timed_calls": 487888,
+      "samples": 4284
+    },
+    "G5": {
+      "setup_validation": "OK",
+      "trials": 84,
+      "calls_per_graph": 15,
+      "settings": 28,
+      "timed_calls": 819870,
+      "samples": 4284
+    },
+    "G6": {
+      "setup_validation": "OK",
+      "trials": 84,
+      "calls_per_graph": 2,
+      "settings": 28,
+      "timed_calls": 108368,
+      "samples": 4284
+    },
+    "H1": {
+      "setup_validation": "OK",
+      "trials": 84,
+      "calls_per_graph": 4,
+      "settings": 28,
+      "timed_calls": 353456,
+      "samples": 4284
+    },
+    "H2": {
+      "setup_validation": "OK",
+      "trials": 84,
+      "calls_per_graph": 4,
+      "settings": 28,
+      "timed_calls": 353024,
+      "samples": 4284
+    },
+    "H3": {
+      "setup_validation": "OK",
+      "trials": 84,
+      "calls_per_graph": 3,
+      "settings": 28,
+      "timed_calls": 247536,
+      "samples": 4284
+    },
+    "H4": {
+      "setup_validation": "OK",
+      "trials": 84,
+      "calls_per_graph": 4,
+      "settings": 28,
+      "timed_calls": 354848,
+      "samples": 4284
+    }
+  },
+  "restored": true,
+  "run_s": 6020.026
+}

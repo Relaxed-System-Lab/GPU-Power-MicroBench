@@ -1,0 +1,16 @@
+{
+  "finish": "2026-12-22T05:23:53.857+00:00",
+  "after": {
+    "uuid": "GPU-835ba0d7-7218-84be-af2e-2beba13420e8",
+    "name": "NVIDIA H100 PCIe",
+    "driver_version": "570.195.03",
+    "clocks.sm": "1605",
+    "clocks.mem": "1593",
+    "utilization.gpu": "0",
+    "power.limit": "350.00",
+    "enforced.power.limit": "350.00",
+    "power.min_limit": "200.00",
+    "power.max_limit": "350.00",
+    "memory.used": "0"
+  }
+}
